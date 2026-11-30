@@ -22,16 +22,17 @@ window.portfolioProjects = [
   },
   {
     title: "100 Million Learners: Global Learner Market Research",
-    category: "Thunderbird student consulting project · In progress",
+    category: "Thunderbird student consulting project · Delivered Nov 2026",
     focus: ["Business Analysis", "Project Management"],
-    summary: "The 100 Million Learners initiative aims to expand access to world-class entrepreneurship, leadership, and business education for learners around the world. Our team is researching markets across Africa, Asia, and Latin America to learn how learners in different regions discover, evaluate, and engage with online education.",
+    summary: "The 100 Million Learners initiative aims to expand access to world-class entrepreneurship, leadership, and business education for learners around the world. Our team researched markets across Africa, Asia, and Latin America to learn how learners discover, evaluate, and engage with online education, and to help 100 Million Learners prioritize its outreach.",
     contributions: [
-      "Co-lead the student consulting team, coordinating the work and keeping the project on track.",
-      "Lead research on the Sub-Saharan Africa region: learner motivations, messaging, visual storytelling, and social media engagement.",
-      "Help build the presentation slides that turn the research into clear recommendations.",
-      "The team will deliver regional insights and country-specific recommendations for priority markets to inform future organic and paid marketing that raises awareness, engagement, and enrollment."
+      "Co-led the student consulting team, coordinating the work and keeping the project on track through final delivery.",
+      "Led research on the Sub-Saharan Africa region: learner motivations, messaging, visual storytelling, and social media engagement.",
+      "Helped build the presentation slides that turned the research into clear recommendations.",
+      "Researched every market with the same variables and rated priority markets on five criteria: market opportunity, learner demand, digital access, existing partnerships, and implementation readiness.",
+      "Delivered two final deliverables: a regional landscape, and country-specific, practical outreach recommendations for the priority countries."
     ],
-    tags: ["Market Research", "Team Leadership", "Sub-Saharan Africa", "Learner Insights", "Storytelling"],
+    tags: ["Market Research", "Market Prioritization", "Team Leadership", "Sub-Saharan Africa", "Learner Insights", "Storytelling"],
     url: "",
     image: "",
     imageAlt: ""
