@@ -112,7 +112,7 @@ window.portfolioProjects = [
     title: "CRM Demand Forecast & Accuracy Analysis",
     category: "Google Sheets · Demand planning project · Nov 2026",
     focus: ["Data Analysis", "Operations"],
-    summary: "I extended my CRM Sales Pipeline Dashboard into a demand planning exercise. Using Won deals from a B2B computer hardware company (Maven Analytics sample dataset, Mar–Dec 2017), I built monthly sales actuals and a 3-month moving-average forecast, then measured forecast accuracy and bias, the core metrics demand planners use.",
+    summary: "In Nov 2026, I extended my CRM Sales Pipeline Dashboard into a demand planning exercise using the same data. Working with Won deals from a B2B computer hardware company (Maven Analytics sample dataset covering Mar–Dec 2017), I built monthly sales actuals and a 3-month moving-average forecast, then measured forecast accuracy and bias, the core metrics demand planners use.",
     contributions: [
       "Totaled $10.0M in Won sales across 10 months and reconciled monthly totals to the overall total to confirm the data was complete.",
       "Forecast MAPE was 21.8% with a bias of −1.6%: the errors were large but random, not systematic over- or under-forecasting.",
