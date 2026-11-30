@@ -110,7 +110,7 @@ window.portfolioProjects = [
   },
   {
     title: "CRM Demand Forecast & Accuracy Analysis",
-    category: "Google Sheets · Demand planning project",
+    category: "Google Sheets · Demand planning project · Nov 2026",
     focus: ["Data Analysis", "Operations"],
     summary: "I extended my CRM Sales Pipeline Dashboard into a demand planning exercise. Using Won deals from a B2B computer hardware company (Maven Analytics sample dataset, Mar–Dec 2017), I built monthly sales actuals and a 3-month moving-average forecast, then measured forecast accuracy and bias, the core metrics demand planners use.",
     contributions: [
@@ -120,9 +120,9 @@ window.portfolioProjects = [
       "Next step: add a quarterly seasonality adjustment to the forecast and compare its accuracy with this baseline."
     ],
     tags: ["Google Sheets", "SUMIFS", "EDATE", "Moving Averages", "Forecast Accuracy (MAPE)", "Demand Planning"],
-    url: "",
-    image: "",
-    imageAlt: ""
+    url: "dashboards/#crm-forecast",
+    image: "dashboards/crm-demand-forecast.png",
+    imageAlt: "Google Sheets table of monthly actual sales, 3-month moving-average forecast, error, and absolute percent error, with MAPE 21.82% and bias -1.63%, beside a line chart of actual versus forecast sales from March to December 2017"
   },
   {
     title: "Walmart Area Manager Job Simulation",

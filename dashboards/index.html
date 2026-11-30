@@ -93,6 +93,31 @@
           </div>
         </div>
       </article>
+      <article class="dash-card" id="crm-forecast" aria-labelledby="forecast-title">
+        <a class="dash-preview" href="crm-demand-forecast.png" target="_blank" rel="noopener">
+          <img src="crm-demand-forecast.png" alt="Google Sheets table of monthly actual sales, 3-month moving-average forecast, error, and absolute percent error, with MAPE 21.82% and bias -1.63%, beside a line chart of actual versus forecast sales from March to December 2017" width="2000" height="690" loading="lazy">
+        </a>
+        <div class="dash-body">
+          <div class="dash-main">
+            <p class="eyebrow">Google Sheets · Demand planning</p>
+            <h2 id="forecast-title">CRM Demand Forecast &amp; Accuracy Analysis</h2>
+            <p class="dash-subtitle">Extension of the CRM Sales Pipeline Dashboard · Nov 2026</p>
+            <p>I turned Won deals from a B2B computer hardware company (Maven Analytics sample dataset, Mar–Dec 2017) into monthly sales actuals and a 3-month moving-average forecast using SUMIFS, EDATE, and moving averages, then measured forecast accuracy (MAPE) and bias, the core metrics demand planners use.</p>
+            <p><strong>Next step:</strong> add a quarterly seasonality adjustment and compare its accuracy with this baseline.</p>
+            <div class="dash-actions">
+              <a class="button primary" href="crm-demand-forecast.png" target="_blank" rel="noopener">View Full Size<span class="visually-hidden"> (image, opens in a new tab)</span></a>
+            </div>
+          </div>
+          <div class="dash-findings">
+            <h3>Key findings</h3>
+            <ul>
+              <li>Totaled <strong>$10.0M</strong> in Won sales across 10 months and reconciled monthly totals to the overall total to confirm the data was complete.</li>
+              <li>Forecast MAPE was <strong>21.8%</strong> with a bias of <strong>−1.6%</strong>: errors were large but random, not systematic over- or under-forecasting.</li>
+              <li>Quarter-end months (Mar, Jun, Sep, Dec) reached <strong>$1.1M–$1.3M</strong>, far above the months right after them (about $0.7M). The moving average missed this pattern.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section class="section contact-section" aria-labelledby="dash-contact-title">
