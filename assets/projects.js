@@ -117,7 +117,6 @@ window.portfolioProjects = [
       "Totaled $10.0M in Won sales across 10 months and reconciled monthly totals to the overall total to confirm the data was complete.",
       "Forecast MAPE was 21.8% with a bias of −1.6%: the errors were large but random, not systematic over- or under-forecasting.",
       "Found a quarter-end sales spike: March, June, September, and December sales ($1.1M–$1.3M) ran far above the months right after them (about $0.7M), likely from sales teams closing deals before quarter-end. The moving average missed this pattern.",
-      "Found inconsistent product names during data validation (e.g., “GTXPro” vs. “GTX Pro”), which would affect product-level forecasts.",
       "Next step: add a quarterly seasonality adjustment to the forecast and compare its accuracy with this baseline."
     ],
     tags: ["Google Sheets", "SUMIFS", "EDATE", "Moving Averages", "Forecast Accuracy (MAPE)", "Demand Planning"],
